@@ -10,8 +10,9 @@ $grid-gap-side: $grid-gap / 2;
 
 // Контрольные точки
 $grid-breakpoints: (
-    xl: 1599px,
-    lg: 1279px,
-    td: 1024px,
-    md: 767px,
-    xs: 450px) !default;
+  xl: 1599px,
+  lg: 1279px,
+  md: 1024px,
+  sm: 767px,
+  xs: 450px,
+) !default;

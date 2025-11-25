@@ -1,11 +1,18 @@
 import React from 'react';
-import './style/style.scss';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import Stylekit from "./app/stylekit/Stylekit";
+import Main from "./app/pages/Main";
 
 function App() {
   return (
-    <div className="app">
-      {/* Ваши компоненты и стили будут здесь */}
-    </div>
+    <BrowserRouter>
+      <Routes>
+
+        <Route path="/stylekit" element={<Stylekit />} />
+        <Route path="/main" element={<Main />} />
+        
+      </Routes>
+    </BrowserRouter>
   );
 }
 
