@@ -1,6 +1,6 @@
 import '../../styles/style.scss';
 import { useState } from 'react';
-import Button from './buttons/Button';
+// import Button from './buttons/Button';
 // import iconAdd from '../../assets/stylekit/icons/icon_add.svg';
 
 function Stylekit() {

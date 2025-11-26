@@ -1,12 +1,6 @@
-// Импорт модуля sass:math
 @use "sass:math";
-// Обнуление стилей
 @use "clear-styles";
-// Сетка сайта
 @use "./grid/init" as *;
-// stylekit
-@use "../app/stylekit/stylekit.scss";
-// main
-@use "../app/pages/main.scss";
-// Добавление шрифтов
+@use "../app/stylekit/stylekit";
+@use "../app/pages/main";
 @import url("https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");

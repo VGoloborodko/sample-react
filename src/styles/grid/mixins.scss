@@ -1,3 +1,7 @@
+@use "sass:map";
+@use "sass:math";
+@use 'variables' as *;
+
 // Контейнер
 @mixin container {
   margin: 0 auto;
@@ -34,7 +38,7 @@
   flex: 0 0 auto;
   padding-left: $grid-gap-side;
   padding-right: $grid-gap-side;
-  width: (#{percentage($size / 12)});
+  width: (#{math.percentage(math.div($size, 12))});
 }
 
 // Доработка, реализован блок team-responds, страница о компании
@@ -42,21 +46,21 @@
   flex: 0 0 auto;
   padding-left: $grid-gap-side;
   padding-right: $grid-gap-side;
-  width: (#{percentage($size / 12)});
+  width: (#{math.percentage(math.div($size, 12))});
 }
 
 @mixin col-md($size) {
   flex: 0 0 auto;
   padding-left: $grid-gap-side;
   padding-right: $grid-gap-side;
-  width: (#{percentage($size / 6)});
+  width: (#{math.percentage(math.div($size, 6))});
 }
 
 @mixin col-sm($size) {
   flex: 0 0 auto;
   padding-left: $grid-gap-side;
   padding-right: $grid-gap-side;
-  width: (#{percentage($size / 3)});
+  width: (#{math.percentage(math.div($size, 3))});
 }
 
 // Медиа выражения
@@ -68,7 +72,7 @@
 
 // Контрольная точка
 @mixin bp($name) {
-  $width: map-get($grid-breakpoints, $name);
+  $width: map.get($grid-breakpoints, $name);
 
   @include media($width) {
     @content;
